@@ -91,11 +91,11 @@ class _SueldoControladorState extends State<SueldoControlador> {
         padding: EdgeInsets.all(20),
         child: Column(
           children: [
-            LabelText(text: 'Calculadora de Edad'),
+            LabelText(text: 'Calculadora de Sueldo'),
             SizedBox(height: 20),
             SueldoInput(edad: edad, antiguedad: antiguedad),
             SizedBox(height: 20),
-            PrimaryButton(text: 'Calcular Edad', onPressed: _calcularSueldo),
+            PrimaryButton(text: 'Calcular Sueldo', onPressed: _calcularSueldo),
             SizedBox(height: 20),
             ResultText(text: result),
           ],

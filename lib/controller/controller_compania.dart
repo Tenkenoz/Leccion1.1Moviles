@@ -31,15 +31,12 @@ class SueldoEmpleado_controller {
     }
 
     final r = SueldoEmpleado_model.calcularSueldo(edadInt, antiguedadInt);
-    
-    int sumatoria = 0;
-    for (int i = 1; i <= antiguedadInt; i++) sumatoria += i;
-    int bonoAntiguedad = 100 * sumatoria;
+
 
     return '--- COMPAÑÍA XYZ: RECIBO DE PAGO ---\n'
            'Sueldo Base: \$35.000\n'
            'Bono por Edad ($edadInt años): \$$edadInt\n'
-           'Bono Antigüedad ($antiguedadInt años): \$$bonoAntiguedad\n'
+           'Bono Antigüedad ($antiguedadInt año)\n'
            '------------------------------------\n'
            'TOTAL SEMANAL: \$${r.sueldo.toInt()}';
   }
